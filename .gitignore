@@ -1,0 +1,16 @@
+raw/
+data/
+reports/
+sanitized/
+rules.local.json
+*.db
+*.beancount
+*.zip
+*.csv
+*.xlsx
+__pycache__/
+*.pyc
+.DS_Store
+
+!sample_data/
+!sample_data/*
